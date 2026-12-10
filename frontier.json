@@ -1,0 +1,12 @@
+{
+  "slug": "buffalo-audit",
+  "nodeId": "buffalo-audit",
+  "title": "Buffalo spending audit",
+  "shortLabel": "Buffalo audit",
+  "question": "Where does Buffalo's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-buffalo-audit",
+  "benchmarkToolsSha": null
+}
